@@ -5,10 +5,12 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
+| [1357-apply-discount-every-n-orders](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
+| [1357-apply-discount-every-n-orders](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1357-apply-discount-every-n-orders) |
 ## String
 |  |
 | ------- |
@@ -80,4 +82,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1201-ugly-number-iii) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->

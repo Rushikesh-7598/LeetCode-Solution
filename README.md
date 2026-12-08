@@ -7,6 +7,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -119,4 +120,8 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->

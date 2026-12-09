@@ -8,16 +8,19 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2301-match-substring-after-replacement) |
 ## Hash Table
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
@@ -124,4 +127,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2256-minimum-average-difference) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->

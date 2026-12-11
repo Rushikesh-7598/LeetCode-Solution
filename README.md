@@ -25,6 +25,7 @@
 | [2301-match-substring-after-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |

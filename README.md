@@ -85,6 +85,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
@@ -182,4 +183,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

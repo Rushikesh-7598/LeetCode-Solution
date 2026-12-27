@@ -41,6 +41,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
@@ -94,6 +95,7 @@
 | [0672-bulb-switcher-ii](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -137,6 +139,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 ## Eulerian Circuit
 |  |
 | ------- |

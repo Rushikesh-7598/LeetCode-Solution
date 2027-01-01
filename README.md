@@ -107,6 +107,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -217,4 +218,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Rushikesh-7598/LeetCode-Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
